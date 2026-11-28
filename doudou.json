@@ -1,21 +1,21 @@
 {
   "title": "两京十五日",
-  "at": "2026-11-28 23:30",
-  "fetchedAt": "2026-11-28T15:30:30.729Z",
-  "runs": 329,
+  "at": "2026-11-29 00:00",
+  "fetchedAt": "2026-11-28T16:00:49.936Z",
+  "runs": 330,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 21:00 - 22:00",
+      "label": "小时榜 22:00 - 23:00",
       "range": "2026-11-28 周六 — 2026-11-28 周六",
-      "active": "2026-11-28 22:00",
-      "version": 25663,
+      "active": "2026-11-28 23:00",
+      "version": 25664,
       "size": 20,
       "rank": 1,
-      "score": 112605839,
-      "wannaSee": 65297,
-      "comments": 116706,
+      "score": 114075479,
+      "wannaSee": 65335,
+      "comments": 117107,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -23,15 +23,15 @@
       "top": [
         {
           "title": "两京十五日",
-          "score": 112605839
+          "score": 114075479
         },
         {
           "title": "今天是太阳雨",
-          "score": 52454310
+          "score": 52411004
         },
         {
           "title": "不为人知的故事",
-          "score": 49092997
+          "score": 51220619
         }
       ]
     },
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 1,
       "score": 108811363,
-      "wannaSee": 65297,
-      "comments": 116706,
+      "wannaSee": 65335,
+      "comments": 117107,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 1,
       "score": 120134292,
-      "wannaSee": 65297,
-      "comments": 116706,
+      "wannaSee": 65335,
+      "comments": 117107,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -100,13 +100,13 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-11-28",
+    "statDate": "2026-11-29",
     "size": 10,
     "rank": 1,
-    "score": 23985076,
-    "discuss": 148263,
-    "totalView": 366723920,
-    "totalDiscuss": 2735222,
+    "score": 23926589,
+    "discuss": 152333,
+    "totalView": 390650509,
+    "totalDiscuss": 2887555,
     "trend": "FLAT",
     "rankDelta": 0,
     "actors": "成毅",
@@ -114,15 +114,15 @@
     "top": [
       {
         "title": "两京十五日",
-        "score": 23985076
+        "score": 23926589
       },
       {
         "title": "今天是太阳雨",
-        "score": 15954105
+        "score": 16803079
       },
       {
         "title": "主角",
-        "score": 16144409
+        "score": 16825586
       }
     ]
   },
@@ -261,9 +261,9 @@
     },
     {
       "hour": "小时榜 22:00 - 23:00",
-      "at": "2026-11-27T18:00:40.335Z",
+      "at": "2026-11-28T16:00:49.936Z",
       "rank": 1,
-      "score": 92245278
+      "score": 114075479
     },
     {
       "hour": "小时榜 23:00 - 00:00",
@@ -326,6 +326,13 @@
       "date": "2026-11-28",
       "xhsRank": 1,
       "xhsScore": 23985076,
+      "dyDailyRank": 1,
+      "dyDailyScore": 108811363
+    },
+    {
+      "date": "2026-11-29",
+      "xhsRank": 1,
+      "xhsScore": 23926589,
       "dyDailyRank": 1,
       "dyDailyScore": 108811363
     }
