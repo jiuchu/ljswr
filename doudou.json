@@ -1,21 +1,21 @@
 {
   "title": "两京十五日",
-  "at": "2026-11-28 20:30",
-  "fetchedAt": "2026-11-28T12:30:43.805Z",
-  "runs": 323,
+  "at": "2026-11-28 21:00",
+  "fetchedAt": "2026-11-28T13:00:51.489Z",
+  "runs": 324,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 18:00 - 19:00",
+      "label": "小时榜 19:00 - 20:00",
       "range": "2026-11-28 周六 — 2026-11-28 周六",
-      "active": "2026-11-28 19:00",
-      "version": 25660,
+      "active": "2026-11-28 20:00",
+      "version": 25661,
       "size": 20,
       "rank": 1,
-      "score": 104468141,
-      "wannaSee": 65083,
-      "comments": 115486,
+      "score": 105378653,
+      "wannaSee": 65118,
+      "comments": 115635,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -23,15 +23,15 @@
       "top": [
         {
           "title": "两京十五日",
-          "score": 104468141
+          "score": 105378653
         },
         {
           "title": "今天是太阳雨",
-          "score": 50016689
+          "score": 49959115
         },
         {
           "title": "不为人知的故事",
-          "score": 46678148
+          "score": 46546735
         }
       ]
     },
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 1,
       "score": 108811363,
-      "wannaSee": 65083,
-      "comments": 115486,
+      "wannaSee": 65118,
+      "comments": 115635,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 1,
       "score": 120134292,
-      "wannaSee": 65083,
-      "comments": 115487,
+      "wannaSee": 65118,
+      "comments": 115635,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -100,31 +100,18 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-11-28",
-    "size": 10,
-    "rank": 1,
-    "score": 23985076,
-    "discuss": 148263,
-    "totalView": 366723920,
-    "totalDiscuss": 2735222,
-    "trend": "FLAT",
-    "rankDelta": 0,
-    "actors": "成毅",
-    "tags": "古装/剧情",
-    "top": [
-      {
-        "title": "两京十五日",
-        "score": 23985076
-      },
-      {
-        "title": "今天是太阳雨",
-        "score": 15954105
-      },
-      {
-        "title": "主角",
-        "score": 16144409
-      }
-    ]
+    "statDate": "",
+    "size": 0,
+    "rank": null,
+    "score": null,
+    "discuss": null,
+    "totalView": null,
+    "totalDiscuss": null,
+    "trend": "",
+    "rankDelta": null,
+    "actors": "",
+    "tags": "",
+    "top": []
   },
   "hourly": [
     {
@@ -243,9 +230,9 @@
     },
     {
       "hour": "小时榜 19:00 - 20:00",
-      "at": "2026-11-27T13:30:31.534Z",
+      "at": "2026-11-28T13:00:51.489Z",
       "rank": 1,
-      "score": 90701606
+      "score": 105378653
     },
     {
       "hour": "小时榜 20:00 - 21:00",
@@ -324,8 +311,8 @@
     },
     {
       "date": "2026-11-28",
-      "xhsRank": 1,
-      "xhsScore": 23985076,
+      "xhsRank": null,
+      "xhsScore": null,
       "dyDailyRank": 1,
       "dyDailyScore": 108811363
     }
