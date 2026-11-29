@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-11-29T12:30:41.484Z",
+ "captured_at": "2026-11-29T21:24:22.487Z",
  "stamp": {
-  "real_date": "2026-11-29",
-  "real_time": "2026-11-29 20:30",
+  "real_date": "2026-11-30",
+  "real_time": "2026-11-30 05:24",
   "db_date": "2026-11-29",
-  "update_time": "2026-11-29 20:30"
+  "update_time": "2026-11-30 05:24"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -1340,6 +1340,52 @@
   },
   {
    "d": "2026-11-29",
+   "board": "onair",
+   "rank": 1,
+   "idx": 1.959,
+   "trend": "up",
+   "platform": "爱奇艺",
+   "tv": [
+    "CCTV8"
+   ],
+   "web": [
+    "爱奇艺"
+   ],
+   "roles": [
+    {
+     "actor": "成毅",
+     "role": "朱瞻基",
+     "contribute": 0.4353,
+     "yiren": 0.4886
+    },
+    {
+     "actor": "林更新",
+     "role": "吴定缘",
+     "contribute": 0.2081,
+     "yiren": 0.4812
+    },
+    {
+     "actor": "吴幸键",
+     "role": "于谦",
+     "contribute": 0.0866,
+     "yiren": 0.3375
+    },
+    {
+     "actor": "姜佩瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0736,
+     "yiren": 0.4598
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.0415,
+     "yiren": 0.3934
+    }
+   ]
+  },
+  {
+   "d": "2026-11-30",
    "board": "onair",
    "rank": 1,
    "idx": 1.959,
