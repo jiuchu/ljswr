@@ -1,7 +1,7 @@
 {
  "title": "两京十五日",
  "qipuId": "3190714930072901",
- "captured_at": "2026-11-29T00:30:30.696Z",
+ "captured_at": "2026-11-29T04:30:28.882Z",
  "calendar": {
   "rows": [
    {
@@ -125,16 +125,16 @@
   "tail": ""
  },
  "progress": {
-  "update_status": "更新至20集/共26集",
-  "update_notification": "VIP会员每日19:30更新",
+  "update_status": "26集全",
+  "update_notification": "",
   "display_update_notification": "非会员每日19:30更新",
-  "extra_tip": "21-26集待更新",
-  "ep_now": 20,
+  "extra_tip": "",
+  "ep_now": null,
   "ep_total": 26,
   "total_episode": 26,
-  "heat": 9698,
-  "publish_date": "2026-11-26 21:04"
+  "heat": 9948,
+  "publish_date": "2026-11-29 11:50"
  },
- "reserve": 2929450,
+ "reserve": 2929382,
  "errors": []
 }
