@@ -1,8 +1,8 @@
 {
   "title": "两京十五日",
-  "at": "2026-11-29 18:00",
-  "fetchedAt": "2026-11-29T10:00:45.407Z",
-  "runs": 366,
+  "at": "2026-11-29 18:30",
+  "fetchedAt": "2026-11-29T10:30:37.415Z",
+  "runs": 367,
   "dy": [
     {
       "id": "dyRealTime",
@@ -14,8 +14,8 @@
       "size": 20,
       "rank": 1,
       "score": 127535880,
-      "wannaSee": 66396,
-      "comments": 122278,
+      "wannaSee": 66437,
+      "comments": 122489,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 1,
       "score": 122563819,
-      "wannaSee": 66396,
-      "comments": 122278,
+      "wannaSee": 66437,
+      "comments": 122489,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 1,
       "score": 120134292,
-      "wannaSee": 66396,
-      "comments": 122279,
+      "wannaSee": 66437,
+      "comments": 122489,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -225,7 +225,7 @@
     },
     {
       "hour": "小时榜 16:00 - 17:00",
-      "at": "2026-11-29T10:00:45.407Z",
+      "at": "2026-11-29T10:30:37.415Z",
       "rank": 1,
       "score": 127535880
     },
