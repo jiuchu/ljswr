@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-11-30T08:30:44.103Z",
+ "captured_at": "2026-11-30T10:04:34.389Z",
  "stamp": {
   "real_date": "2026-11-30",
-  "real_time": "2026-11-30 16:30",
+  "real_time": "2026-11-30 18:04",
   "db_date": "2026-11-30",
-  "update_time": "2026-11-30 16:30"
+  "update_time": "2026-11-30 18:04"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -17,7 +17,7 @@
    {
     "rank": 1,
     "name": "两京十五日",
-    "idx": 2.4,
+    "idx": 2.1,
     "trend": "up"
    },
    {
@@ -114,13 +114,13 @@
    },
    {
     "rank": 7,
-    "name": "疾风劲草",
+    "name": "云初令",
     "idx": 0.466,
     "trend": "down"
    },
    {
     "rank": 8,
-    "name": "云初令",
+    "name": "疾风劲草",
     "idx": 0.466,
     "trend": "down"
    },
@@ -142,7 +142,7 @@
   "d": null,
   "board": "onair",
   "rank": 1,
-  "idx": 2.4,
+  "idx": 2.1,
   "trend": "up",
   "platform": "爱奇艺",
   "tv": [
@@ -155,38 +155,38 @@
    {
     "actor": "成毅",
     "role": "朱瞻基",
-    "contribute": 0.4932,
-    "yiren": 0.4667
+    "contribute": 0.4453,
+    "yiren": 0.4897
    },
    {
     "actor": "林更新",
     "role": "吴定缘",
-    "contribute": 0.1663,
-    "yiren": 0.2857
-   },
-   {
-    "actor": "姜佩瑶",
-    "role": "苏荆溪",
-    "contribute": 0.0761,
-    "yiren": 0.6522
+    "contribute": 0.1847,
+    "yiren": 0.5761
    },
    {
     "actor": "吴幸键",
     "role": "于谦",
-    "contribute": 0.0713,
-    "yiren": 0
+    "contribute": 0.0935,
+    "yiren": 0.3293
    },
    {
-    "actor": "张凯莹",
-    "role": "吴玉露",
-    "contribute": 0.0419,
-    "yiren": 0.5
+    "actor": "姜佩瑶",
+    "role": "苏荆溪",
+    "contribute": 0.0757,
+    "yiren": 0.4713
+   },
+   {
+    "actor": "陈数",
+    "role": "张皇后",
+    "contribute": 0.0435,
+    "yiren": 0.4107
    }
   ]
  },
  "paid": {
-  "date": "2026-11-28",
-  "update_time": "2026-11-30 15:13",
+  "date": "2026-11-29",
+  "update_time": "2026-11-30 17:56",
   "labels": [
    "观众包场",
    "云周边",
@@ -197,32 +197,32 @@
    {
     "rank": 1,
     "name": "两京十五日",
-    "daily": "500万+",
-    "cumulative": "4千万+"
+    "daily": "300万+",
+    "cumulative": "5千万+"
    },
    {
     "rank": 2,
-    "name": "多喜一家人",
-    "daily": "10万+",
+    "name": "古乐风华录",
+    "daily": "300万+",
     "cumulative": "300万+"
    },
    {
     "rank": 3,
+    "name": "多喜一家人",
+    "daily": "10万+",
+    "cumulative": "500万+"
+   },
+   {
+    "rank": 4,
     "name": "宝珠",
     "daily": "1万+",
     "cumulative": "200万+"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "name": "不为人知的故事",
     "daily": "1万+",
     "cumulative": "50万+"
-   },
-   {
-    "rank": 5,
-    "name": "风生水起",
-    "daily": "1万+",
-    "cumulative": "10万+"
    },
    {
     "rank": 6,
@@ -232,12 +232,18 @@
    },
    {
     "rank": 7,
-    "name": "骨鉴卿心",
+    "name": "风生水起",
     "daily": "5千以下",
     "cumulative": "10万+"
    },
    {
     "rank": 8,
+    "name": "骨鉴卿心",
+    "daily": "5千以下",
+    "cumulative": "10万+"
+   },
+   {
+    "rank": 9,
     "name": "无声的回响",
     "daily": "5千以下",
     "cumulative": "1万+"
@@ -245,17 +251,17 @@
   ],
   "mine": {
    "rank": 1,
-   "daily": "500万+",
-   "cumulative": "4千万+",
+   "daily": "300万+",
+   "cumulative": "5千万+",
    "parts": [
     {
      "name": "观众包场",
-     "level": "200万+",
-     "blocks": 4
+     "level": "50万+",
+     "blocks": 3
     },
     {
      "name": "云周边",
-     "level": "50万+",
+     "level": "100万+",
      "blocks": 3
     },
     {
@@ -1388,7 +1394,7 @@
    "d": "2026-11-30",
    "board": "onair",
    "rank": 1,
-   "idx": 2.4,
+   "idx": 2.1,
    "trend": "up",
    "platform": "爱奇艺",
    "tv": [
@@ -1401,32 +1407,32 @@
     {
      "actor": "成毅",
      "role": "朱瞻基",
-     "contribute": 0.4932,
-     "yiren": 0.4667
+     "contribute": 0.4453,
+     "yiren": 0.4897
     },
     {
      "actor": "林更新",
      "role": "吴定缘",
-     "contribute": 0.1663,
-     "yiren": 0.2857
-    },
-    {
-     "actor": "姜佩瑶",
-     "role": "苏荆溪",
-     "contribute": 0.0761,
-     "yiren": 0.6522
+     "contribute": 0.1847,
+     "yiren": 0.5761
     },
     {
      "actor": "吴幸键",
      "role": "于谦",
-     "contribute": 0.0713,
-     "yiren": 0
+     "contribute": 0.0935,
+     "yiren": 0.3293
     },
     {
-     "actor": "张凯莹",
-     "role": "吴玉露",
-     "contribute": 0.0419,
-     "yiren": 0.5
+     "actor": "姜佩瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0757,
+     "yiren": 0.4713
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.0435,
+     "yiren": 0.4107
     }
    ]
   }
