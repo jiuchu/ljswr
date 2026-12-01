@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-01T08:30:40.053Z",
+ "captured_at": "2026-12-01T12:30:42.123Z",
  "stamp": {
   "real_date": "2026-12-01",
-  "real_time": "2026-12-01 16:30",
+  "real_time": "2026-12-01 20:30",
   "db_date": "2026-12-01",
-  "update_time": "2026-12-01 16:30"
+  "update_time": "2026-12-01 20:30"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -40,20 +40,20 @@
    },
    {
     "rank": 5,
+    "name": "今天是太阳雨",
+    "idx": 1.361,
+    "trend": "down"
+   },
+   {
+    "rank": 6,
     "name": "兰香如故",
     "idx": 1.321,
     "trend": "up"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "name": "嫁金钗",
     "idx": 1.289,
-    "trend": "down"
-   },
-   {
-    "rank": 7,
-    "name": "今天是太阳雨",
-    "idx": 1.263,
     "trend": "down"
    },
    {
@@ -79,7 +79,7 @@
    {
     "rank": 1,
     "name": "此刻的生活",
-    "idx": 0.779,
+    "idx": 0.767,
     "trend": "up"
    },
    {
@@ -90,21 +90,21 @@
    },
    {
     "rank": 3,
-    "name": "凤舞九天",
-    "idx": 0.562,
-    "trend": "flat"
-   },
-   {
-    "rank": 4,
     "name": "百妖谱",
     "idx": 0.535,
     "trend": "down"
    },
    {
-    "rank": 5,
+    "rank": 4,
     "name": "金枝",
     "idx": 0.51,
     "trend": "up"
+   },
+   {
+    "rank": 5,
+    "name": "凤舞九天",
+    "idx": 0.5,
+    "trend": "down"
    },
    {
     "rank": 6,
@@ -155,38 +155,38 @@
    {
     "actor": "成毅",
     "role": "朱瞻基",
-    "contribute": 0.4765,
-    "yiren": 0.5426
+    "contribute": 0.4357,
+    "yiren": 0.522
    },
    {
     "actor": "林更新",
     "role": "吴定缘",
-    "contribute": 0.1678,
-    "yiren": 0.5094
-   },
-   {
-    "actor": "姜珮瑶",
-    "role": "苏荆溪",
-    "contribute": 0.0803,
-    "yiren": 0.1698
+    "contribute": 0.1839,
+    "yiren": 0.5944
    },
    {
     "actor": "吴幸键",
     "role": "于谦",
-    "contribute": 0.0609,
-    "yiren": 1
+    "contribute": 0.0895,
+    "yiren": 0.3683
    },
    {
-    "actor": "王和",
-    "role": "昨叶何",
-    "contribute": 0.0455,
-    "yiren": 0.8793
+    "actor": "姜珮瑶",
+    "role": "苏荆溪",
+    "contribute": 0.084,
+    "yiren": 0.5467
+   },
+   {
+    "actor": "陈数",
+    "role": "张皇后",
+    "contribute": 0.044,
+    "yiren": 0.4026
    }
   ]
  },
  "paid": {
-  "date": "2026-11-29",
-  "update_time": "2026-11-30 17:56",
+  "date": "2026-11-30",
+  "update_time": "2026-12-01 18:20",
   "labels": [
    "观众包场",
    "云周边",
@@ -197,13 +197,13 @@
    {
     "rank": 1,
     "name": "两京十五日",
-    "daily": "300万+",
+    "daily": "200万+",
     "cumulative": "5千万+"
    },
    {
     "rank": 2,
     "name": "古乐风华录",
-    "daily": "300万+",
+    "daily": "50万+",
     "cumulative": "300万+"
    },
    {
@@ -214,15 +214,15 @@
    },
    {
     "rank": 4,
-    "name": "宝珠",
-    "daily": "1万+",
-    "cumulative": "200万+"
+    "name": "不为人知的故事",
+    "daily": "10万+",
+    "cumulative": "100万+"
    },
    {
     "rank": 5,
-    "name": "不为人知的故事",
+    "name": "宝珠",
     "daily": "1万+",
-    "cumulative": "50万+"
+    "cumulative": "200万+"
    },
    {
     "rank": 6,
@@ -232,42 +232,42 @@
    },
    {
     "rank": 7,
-    "name": "风生水起",
+    "name": "无声的回响",
     "daily": "5千以下",
-    "cumulative": "10万+"
+    "cumulative": "1万+"
    },
    {
     "rank": 8,
-    "name": "骨鉴卿心",
-    "daily": "5千以下",
+    "name": "风生水起",
+    "daily": "0",
     "cumulative": "10万+"
    },
    {
     "rank": 9,
-    "name": "无声的回响",
-    "daily": "5千以下",
-    "cumulative": "1万+"
+    "name": "骨鉴卿心",
+    "daily": "0",
+    "cumulative": "10万+"
    }
   ],
   "mine": {
    "rank": 1,
-   "daily": "300万+",
+   "daily": "200万+",
    "cumulative": "5千万+",
    "parts": [
     {
      "name": "观众包场",
-     "level": "50万+",
-     "blocks": 3
+     "level": "5千以下",
+     "blocks": 1
     },
     {
      "name": "云周边",
-     "level": "100万+",
-     "blocks": 3
+     "level": "10万+",
+     "blocks": 2
     },
     {
      "name": "品牌广告",
-     "level": "200万+",
-     "blocks": 4
+     "level": "100万+",
+     "blocks": 3
     },
     {
      "name": "主创投入",
@@ -1453,32 +1453,32 @@
     {
      "actor": "成毅",
      "role": "朱瞻基",
-     "contribute": 0.4765,
-     "yiren": 0.5426
+     "contribute": 0.4357,
+     "yiren": 0.522
     },
     {
      "actor": "林更新",
      "role": "吴定缘",
-     "contribute": 0.1678,
-     "yiren": 0.5094
-    },
-    {
-     "actor": "姜珮瑶",
-     "role": "苏荆溪",
-     "contribute": 0.0803,
-     "yiren": 0.1698
+     "contribute": 0.1839,
+     "yiren": 0.5944
     },
     {
      "actor": "吴幸键",
      "role": "于谦",
-     "contribute": 0.0609,
-     "yiren": 1
+     "contribute": 0.0895,
+     "yiren": 0.3683
     },
     {
-     "actor": "王和",
-     "role": "昨叶何",
-     "contribute": 0.0455,
-     "yiren": 0.8793
+     "actor": "姜珮瑶",
+     "role": "苏荆溪",
+     "contribute": 0.084,
+     "yiren": 0.5467
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.044,
+     "yiren": 0.4026
     }
    ]
   }
