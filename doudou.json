@@ -1,8 +1,8 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-02 19:00",
-  "fetchedAt": "2026-12-02T11:00:34.222Z",
-  "runs": 512,
+  "at": "2026-12-02 19:30",
+  "fetchedAt": "2026-12-02T11:30:34.176Z",
+  "runs": 513,
   "dy": [
     {
       "id": "dyRealTime",
@@ -14,8 +14,8 @@
       "size": 20,
       "rank": 1,
       "score": 85619623,
-      "wannaSee": 68894,
-      "comments": 153596,
+      "wannaSee": 68912,
+      "comments": 153729,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -38,15 +38,15 @@
     {
       "id": "dyDaily",
       "name": "抖音剧集日榜",
-      "label": "日榜 11-30",
-      "range": "2026-11-30 周一 — 2026-12-01 周二",
-      "active": "2026-12-01 14:00",
-      "version": 1086,
+      "label": "日榜 12-01",
+      "range": "2026-12-01 周二 — 2026-12-02 周三",
+      "active": "2026-12-02 14:00",
+      "version": 1087,
       "size": 20,
       "rank": 1,
-      "score": 130193100,
-      "wannaSee": 68894,
-      "comments": 153597,
+      "score": 116382173,
+      "wannaSee": 68912,
+      "comments": 153729,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -54,15 +54,15 @@
       "top": [
         {
           "title": "两京十五日",
-          "score": 130193100
+          "score": 116382173
         },
         {
           "title": "不为人知的故事",
-          "score": 56403533
+          "score": 53992143
         },
         {
           "title": "十万狂花入梦来",
-          "score": 25109987
+          "score": 37919257
         }
       ]
     },
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 1,
       "score": 132161488,
-      "wannaSee": 68894,
-      "comments": 153597,
+      "wannaSee": 68912,
+      "comments": 153729,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -225,7 +225,7 @@
     },
     {
       "hour": "小时榜 16:00 - 17:00",
-      "at": "2026-12-02T11:00:34.222Z",
+      "at": "2026-12-02T11:30:34.176Z",
       "rank": 1,
       "score": 85619623
     },
@@ -355,7 +355,7 @@
       "xhsRank": 1,
       "xhsScore": 21525343,
       "dyDailyRank": 1,
-      "dyDailyScore": 130193100
+      "dyDailyScore": 116382173
     }
   ],
   "lastError": ""
