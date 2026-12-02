@@ -31,5 +31,5 @@
       "heat": 6145.36
     }
   ],
-  "lastError": ""
+  "lastError": "page.goto: net::ERR_TIMED_OUT at https://piaofang.maoyan.com/dashboard/web-heat\nCall log:\n  - navigating to \"https://piaofang.maoyan.com/dashboard/web-heat\", waiting until \"domcontentloaded\"\n"
 }
