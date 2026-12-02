@@ -1,35 +1,35 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-02 19:41",
-  "fetchedAt": "2026-12-02T11:41:03.139Z",
+  "at": "2026-12-02 20:00",
+  "fetchedAt": "2026-12-02T12:00:52.656Z",
   "showDate": "2026-12-02",
-  "rank": 1,
+  "rank": 2,
   "total": 10,
-  "heat": 7053.77,
+  "heat": 6606.92,
   "seriesId": 1532467,
   "platform": "爱奇艺独播",
   "releaseInfo": "上线13天",
   "trend": [
     {
       "date": "2026-11-28",
-      "heat": 9771.81
+      "heat": 5128.89
     },
     {
       "date": "2026-11-29",
-      "heat": 9575.51
+      "heat": 9122.7
     },
     {
       "date": "2026-11-30",
-      "heat": 9572.1
+      "heat": 9726.24
     },
     {
       "date": "2026-12-01",
-      "heat": 9405.35
+      "heat": 9435.7
     },
     {
       "date": "2026-12-02",
-      "heat": 6834.35
+      "heat": 7179.93
     }
   ],
-  "lastError": "page.goto: net::ERR_TIMED_OUT at https://piaofang.maoyan.com/dashboard/web-heat\nCall log:\n  - navigating to \"https://piaofang.maoyan.com/dashboard/web-heat\", waiting until \"domcontentloaded\"\n"
+  "lastError": ""
 }
