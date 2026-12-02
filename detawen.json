@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-02T08:30:48.996Z",
+ "captured_at": "2026-12-02T11:55:18.710Z",
  "stamp": {
   "real_date": "2026-12-02",
-  "real_time": "2026-12-02 16:30",
+  "real_time": "2026-12-02 19:55",
   "db_date": "2026-12-02",
-  "update_time": "2026-12-02 16:30"
+  "update_time": "2026-12-02 19:55"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -185,8 +185,8 @@
   ]
  },
  "paid": {
-  "date": "2026-11-30",
-  "update_time": "2026-12-01 18:20",
+  "date": "2026-12-01",
+  "update_time": "2026-12-02 18:56",
   "labels": [
    "观众包场",
    "云周边",
@@ -197,20 +197,20 @@
    {
     "rank": 1,
     "name": "两京十五日",
-    "daily": "200万+",
+    "daily": "100万+",
     "cumulative": "5千万+"
    },
    {
     "rank": 2,
-    "name": "古乐风华录",
-    "daily": "50万+",
-    "cumulative": "300万+"
-   },
-   {
-    "rank": 3,
     "name": "多喜一家人",
     "daily": "10万+",
     "cumulative": "500万+"
+   },
+   {
+    "rank": 3,
+    "name": "古乐风华录",
+    "daily": "10万+",
+    "cumulative": "300万+"
    },
    {
     "rank": 4,
@@ -220,38 +220,44 @@
    },
    {
     "rank": 5,
+    "name": "无声的回响",
+    "daily": "10万+",
+    "cumulative": "10万+"
+   },
+   {
+    "rank": 6,
+    "name": "第五名发家",
+    "daily": "10万+",
+    "cumulative": "10万+"
+   },
+   {
+    "rank": 7,
     "name": "宝珠",
     "daily": "1万+",
     "cumulative": "200万+"
    },
    {
-    "rank": 6,
+    "rank": 8,
     "name": "十万狂花入梦来",
     "daily": "5千以下",
     "cumulative": "100万+"
    },
    {
-    "rank": 7,
-    "name": "无声的回响",
+    "rank": 9,
+    "name": "骨鉴卿心",
     "daily": "5千以下",
-    "cumulative": "1万+"
-   },
-   {
-    "rank": 8,
-    "name": "风生水起",
-    "daily": "0",
     "cumulative": "10万+"
    },
    {
-    "rank": 9,
-    "name": "骨鉴卿心",
+    "rank": 10,
+    "name": "风生水起",
     "daily": "0",
     "cumulative": "10万+"
    }
   ],
   "mine": {
    "rank": 1,
-   "daily": "200万+",
+   "daily": "100万+",
    "cumulative": "5千万+",
    "parts": [
     {
