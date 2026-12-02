@@ -1,21 +1,21 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-02 23:30",
-  "fetchedAt": "2026-12-02T15:30:39.263Z",
-  "runs": 521,
+  "at": "2026-12-03 00:00",
+  "fetchedAt": "2026-12-02T16:00:46.654Z",
+  "runs": 522,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 20:00 - 21:00",
+      "label": "小时榜 22:00 - 23:00",
       "range": "2026-12-02 周三 — 2026-12-02 周三",
-      "active": "2026-12-02 21:00",
-      "version": 25758,
+      "active": "2026-12-02 23:00",
+      "version": 25760,
       "size": 20,
       "rank": 1,
-      "score": 82044764,
-      "wannaSee": 69077,
-      "comments": 155036,
+      "score": 81417294,
+      "wannaSee": 69092,
+      "comments": 155188,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -23,15 +23,15 @@
       "top": [
         {
           "title": "两京十五日",
-          "score": 82044764
+          "score": 81417294
         },
         {
           "title": "不为人知的故事",
-          "score": 50476277
+          "score": 49550897
         },
         {
-          "title": "十万狂花入梦来",
-          "score": 33437849
+          "title": "此刻的生活",
+          "score": 31811670
         }
       ]
     },
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 1,
       "score": 116382173,
-      "wannaSee": 69077,
-      "comments": 155036,
+      "wannaSee": 69092,
+      "comments": 155187,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -61,8 +61,8 @@
           "score": 53992143
         },
         {
-          "title": "十万狂花入梦来",
-          "score": 37919257
+          "title": "此刻的生活",
+          "score": 30745023
         }
       ]
     },
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 1,
       "score": 132161488,
-      "wannaSee": 69077,
-      "comments": 155036,
+      "wannaSee": 69092,
+      "comments": 155188,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -100,13 +100,13 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-12-02",
+    "statDate": "2026-12-03",
     "size": 10,
     "rank": 1,
-    "score": 21525343,
-    "discuss": 93946,
-    "totalView": 487660240,
-    "totalDiscuss": 3241661,
+    "score": 17671390,
+    "discuss": 92290,
+    "totalView": 505331630,
+    "totalDiscuss": 3333951,
     "trend": "FLAT",
     "rankDelta": 0,
     "actors": "成毅",
@@ -114,15 +114,15 @@
     "top": [
       {
         "title": "两京十五日",
-        "score": 21525343
+        "score": 17671390
       },
       {
         "title": "古乐风华录",
-        "score": 12282890
+        "score": 9266917
       },
       {
-        "title": "今天是太阳雨",
-        "score": 9632821
+        "title": "甄嬛传",
+        "score": 7635350
       }
     ]
   },
@@ -261,9 +261,9 @@
     },
     {
       "hour": "小时榜 22:00 - 23:00",
-      "at": "2026-12-01T18:00:35.530Z",
+      "at": "2026-12-02T16:00:46.654Z",
       "rank": 1,
-      "score": 97191897
+      "score": 81417294
     },
     {
       "hour": "小时榜 23:00 - 00:00",
@@ -354,6 +354,13 @@
       "date": "2026-12-02",
       "xhsRank": 1,
       "xhsScore": 21525343,
+      "dyDailyRank": 1,
+      "dyDailyScore": 116382173
+    },
+    {
+      "date": "2026-12-03",
+      "xhsRank": 1,
+      "xhsScore": 17671390,
       "dyDailyRank": 1,
       "dyDailyScore": 116382173
     }
