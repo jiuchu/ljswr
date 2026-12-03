@@ -1,21 +1,21 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-03 23:30",
-  "fetchedAt": "2026-12-03T15:30:41.475Z",
-  "runs": 569,
+  "at": "2026-12-04 00:30",
+  "fetchedAt": "2026-12-03T16:30:41.557Z",
+  "runs": 570,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 21:00 - 22:00",
+      "label": "小时榜 22:00 - 23:00",
       "range": "2026-12-03 周四 — 2026-12-03 周四",
-      "active": "2026-12-03 22:00",
-      "version": 25783,
+      "active": "2026-12-03 23:00",
+      "version": 25784,
       "size": 20,
       "rank": 1,
-      "score": 83805023,
-      "wannaSee": 69513,
-      "comments": 159239,
+      "score": 82472078,
+      "wannaSee": 69527,
+      "comments": 159415,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -23,15 +23,15 @@
       "top": [
         {
           "title": "两京十五日",
-          "score": 83805023
-        },
-        {
-          "title": "不为人知的故事",
-          "score": 41282065
+          "score": 82472078
         },
         {
           "title": "此刻的生活",
-          "score": 39932068
+          "score": 44758069
+        },
+        {
+          "title": "不为人知的故事",
+          "score": 41366416
         }
       ]
     },
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 1,
       "score": 111587680,
-      "wannaSee": 69513,
-      "comments": 159239,
+      "wannaSee": 69527,
+      "comments": 159415,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -57,12 +57,12 @@
           "score": 111587680
         },
         {
-          "title": "不为人知的故事",
-          "score": 49586314
-        },
-        {
           "title": "此刻的生活",
           "score": 32989819
+        },
+        {
+          "title": "不为人知的故事",
+          "score": 49586314
         }
       ]
     },
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 1,
       "score": 132161488,
-      "wannaSee": 69513,
-      "comments": 159238,
+      "wannaSee": 69527,
+      "comments": 159415,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -100,13 +100,13 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-12-03",
+    "statDate": "2026-12-04",
     "size": 10,
     "rank": 1,
-    "score": 17671390,
-    "discuss": 92290,
-    "totalView": 505331630,
-    "totalDiscuss": 3333951,
+    "score": 15861540,
+    "discuss": 73426,
+    "totalView": 521193170,
+    "totalDiscuss": 3407377,
     "trend": "FLAT",
     "rankDelta": 0,
     "actors": "成毅",
@@ -114,15 +114,15 @@
     "top": [
       {
         "title": "两京十五日",
-        "score": 17671390
+        "score": 15861540
       },
       {
         "title": "古乐风华录",
-        "score": 9266917
+        "score": 10548584
       },
       {
         "title": "甄嬛传",
-        "score": 7635350
+        "score": 7871462
       }
     ]
   },
@@ -261,9 +261,9 @@
     },
     {
       "hour": "小时榜 22:00 - 23:00",
-      "at": "2026-12-02T18:30:33.519Z",
+      "at": "2026-12-03T16:30:41.557Z",
       "rank": 1,
-      "score": 81417294
+      "score": 82472078
     },
     {
       "hour": "小时榜 23:00 - 00:00",
@@ -361,6 +361,13 @@
       "date": "2026-12-03",
       "xhsRank": 1,
       "xhsScore": 17671390,
+      "dyDailyRank": 1,
+      "dyDailyScore": 111587680
+    },
+    {
+      "date": "2026-12-04",
+      "xhsRank": 1,
+      "xhsScore": 15861540,
       "dyDailyRank": 1,
       "dyDailyScore": 111587680
     }
