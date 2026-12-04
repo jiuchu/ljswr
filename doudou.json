@@ -1,37 +1,37 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-04 10:30",
-  "fetchedAt": "2026-12-04T02:30:38.103Z",
-  "runs": 590,
+  "at": "2026-12-04 11:00",
+  "fetchedAt": "2026-12-04T03:00:42.853Z",
+  "runs": 591,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 08:00 - 09:00",
+      "label": "小时榜 09:00 - 10:00",
       "range": "2026-12-04 周五 — 2026-12-04 周五",
-      "active": "2026-12-04 09:00",
-      "version": 25794,
+      "active": "2026-12-04 10:00",
+      "version": 25795,
       "size": 20,
-      "rank": 1,
-      "score": 69165047,
-      "wannaSee": 69631,
-      "comments": 160187,
+      "rank": 2,
+      "score": 68572117,
+      "wannaSee": 69642,
+      "comments": 160262,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
       "releaseDate": "2026-11-20",
       "top": [
         {
-          "title": "两京十五日",
-          "score": 69165047
+          "title": "此刻的生活",
+          "score": 70348235
         },
         {
-          "title": "此刻的生活",
-          "score": 66377956
+          "title": "两京十五日",
+          "score": 68572117
         },
         {
           "title": "不为人知的故事",
-          "score": 37808021
+          "score": 37787092
         }
       ]
     },
@@ -43,22 +43,22 @@
       "active": "2026-12-03 14:00",
       "version": 1088,
       "size": 20,
-      "rank": 1,
+      "rank": 2,
       "score": 111587680,
-      "wannaSee": 69631,
-      "comments": 160187,
+      "wannaSee": 69642,
+      "comments": 160262,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
       "releaseDate": "2026-11-20",
       "top": [
         {
-          "title": "两京十五日",
-          "score": 111587680
-        },
-        {
           "title": "此刻的生活",
           "score": 32989819
+        },
+        {
+          "title": "两京十五日",
+          "score": 111587680
         },
         {
           "title": "不为人知的故事",
@@ -74,10 +74,10 @@
       "active": "2026-11-30 14:00",
       "version": 155,
       "size": 20,
-      "rank": 1,
+      "rank": 2,
       "score": 132161488,
-      "wannaSee": 69631,
-      "comments": 160187,
+      "wannaSee": 69642,
+      "comments": 160262,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -183,9 +183,9 @@
     },
     {
       "hour": "小时榜 09:00 - 10:00",
-      "at": "2026-12-03T03:30:29.355Z",
-      "rank": 1,
-      "score": 84594849
+      "at": "2026-12-04T03:00:42.853Z",
+      "rank": 2,
+      "score": 68572117
     },
     {
       "hour": "小时榜 10:00 - 11:00",
@@ -368,7 +368,7 @@
       "date": "2026-12-04",
       "xhsRank": 1,
       "xhsScore": 15861540,
-      "dyDailyRank": 1,
+      "dyDailyRank": 2,
       "dyDailyScore": 111587680
     }
   ],
