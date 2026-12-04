@@ -1,8 +1,8 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-04 23:30",
-  "fetchedAt": "2026-12-04T15:30:43.467Z",
-  "runs": 616,
+  "at": "2026-12-05 00:00",
+  "fetchedAt": "2026-12-04T16:00:49.486Z",
+  "runs": 617,
   "dy": [
     {
       "id": "dyRealTime",
@@ -14,8 +14,8 @@
       "size": 20,
       "rank": 2,
       "score": 64464665,
-      "wannaSee": 70839,
-      "comments": 166521,
+      "wannaSee": 70911,
+      "comments": 166986,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 2,
       "score": 106522263,
-      "wannaSee": 70839,
-      "comments": 166521,
+      "wannaSee": 70913,
+      "comments": 166986,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 2,
       "score": 132161488,
-      "wannaSee": 70839,
-      "comments": 166521,
+      "wannaSee": 70912,
+      "comments": 166986,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -100,13 +100,13 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-12-04",
+    "statDate": "2026-12-05",
     "size": 10,
     "rank": 1,
-    "score": 15861540,
-    "discuss": 73426,
-    "totalView": 521193170,
-    "totalDiscuss": 3407377,
+    "score": 12606843,
+    "discuss": 73670,
+    "totalView": 533800013,
+    "totalDiscuss": 3481047,
     "trend": "FLAT",
     "rankDelta": 0,
     "actors": "成毅",
@@ -114,15 +114,15 @@
     "top": [
       {
         "title": "两京十五日",
-        "score": 15861540
+        "score": 12606843
+      },
+      {
+        "title": "此刻的生活",
+        "score": 57322746
       },
       {
         "title": "古乐风华录",
-        "score": 10548584
-      },
-      {
-        "title": "甄嬛传",
-        "score": 7871462
+        "score": 11465822
       }
     ]
   },
@@ -255,7 +255,7 @@
     },
     {
       "hour": "小时榜 21:00 - 22:00",
-      "at": "2026-12-04T15:30:43.467Z",
+      "at": "2026-12-04T16:00:49.486Z",
       "rank": 2,
       "score": 64464665
     },
@@ -368,6 +368,13 @@
       "date": "2026-12-04",
       "xhsRank": 1,
       "xhsScore": 15861540,
+      "dyDailyRank": 2,
+      "dyDailyScore": 106522263
+    },
+    {
+      "date": "2026-12-05",
+      "xhsRank": 1,
+      "xhsScore": 12606843,
       "dyDailyRank": 2,
       "dyDailyScore": 106522263
     }
