@@ -1,21 +1,21 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-05 23:30",
-  "fetchedAt": "2026-12-05T15:30:36.921Z",
-  "runs": 664,
+  "at": "2026-12-06 00:00",
+  "fetchedAt": "2026-12-05T16:00:44.793Z",
+  "runs": 665,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 21:00 - 22:00",
+      "label": "小时榜 22:00 - 23:00",
       "range": "2026-12-05 周六 — 2026-12-05 周六",
-      "active": "2026-12-05 22:00",
-      "version": 25831,
+      "active": "2026-12-05 23:00",
+      "version": 25832,
       "size": 20,
       "rank": 3,
-      "score": 62947269,
-      "wannaSee": 72043,
-      "comments": 173419,
+      "score": 66520424,
+      "wannaSee": 72053,
+      "comments": 173516,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -23,15 +23,15 @@
       "top": [
         {
           "title": "此刻的生活",
-          "score": 113735992
+          "score": 115253967
         },
         {
           "title": "疾风劲草",
-          "score": 78895443
+          "score": 82814819
         },
         {
           "title": "两京十五日",
-          "score": 62947269
+          "score": 66520424
         }
       ]
     },
@@ -45,8 +45,8 @@
       "size": 20,
       "rank": 3,
       "score": 94302470,
-      "wannaSee": 72043,
-      "comments": 173419,
+      "wannaSee": 72053,
+      "comments": 173517,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -76,8 +76,8 @@
       "size": 20,
       "rank": 3,
       "score": 132161488,
-      "wannaSee": 72043,
-      "comments": 173419,
+      "wannaSee": 72052,
+      "comments": 173517,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -100,13 +100,13 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-12-05",
+    "statDate": "2026-12-06",
     "size": 10,
     "rank": 1,
-    "score": 12606843,
-    "discuss": 73670,
-    "totalView": 533800013,
-    "totalDiscuss": 3481047,
+    "score": 12103049,
+    "discuss": 57042,
+    "totalView": 545903062,
+    "totalDiscuss": 3538089,
     "trend": "FLAT",
     "rankDelta": 0,
     "actors": "成毅",
@@ -114,15 +114,15 @@
     "top": [
       {
         "title": "两京十五日",
-        "score": 12606843
+        "score": 12103049
       },
       {
         "title": "此刻的生活",
-        "score": 57322746
+        "score": 72647725
       },
       {
         "title": "古乐风华录",
-        "score": 11465822
+        "score": 13207985
       }
     ]
   },
@@ -261,9 +261,9 @@
     },
     {
       "hour": "小时榜 22:00 - 23:00",
-      "at": "2026-12-03T18:30:31.852Z",
-      "rank": 1,
-      "score": 82472078
+      "at": "2026-12-05T16:00:44.793Z",
+      "rank": 3,
+      "score": 66520424
     },
     {
       "hour": "小时榜 23:00 - 00:00",
@@ -375,6 +375,13 @@
       "date": "2026-12-05",
       "xhsRank": 1,
       "xhsScore": 12606843,
+      "dyDailyRank": 3,
+      "dyDailyScore": 94302470
+    },
+    {
+      "date": "2026-12-06",
+      "xhsRank": 1,
+      "xhsScore": 12103049,
       "dyDailyRank": 3,
       "dyDailyScore": 94302470
     }
