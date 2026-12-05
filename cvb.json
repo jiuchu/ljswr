@@ -1,21 +1,21 @@
 {
   "name": "两京十五日",
-  "at": "2026-12-03 18:41",
-  "atDay": "2026-12-03",
-  "fetchedAt": "2026-12-03T10:41:06.489Z",
-  "runs": 16,
+  "at": "2026-12-05 18:40",
+  "atDay": "2026-12-05",
+  "fetchedAt": "2026-12-05T10:40:53.768Z",
+  "runs": 17,
   "available": {
-    "from": "2026-11-26",
-    "to": "2026-12-02",
+    "from": "2026-11-27",
+    "to": "2026-12-03",
     "days": 7
   },
   "board": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "size": 10,
-    "inBoard": true,
+    "inBoard": false,
     "top": "多喜一家人"
   },
-  "inBoard": true,
+  "inBoard": false,
   "latest": {
     "date": "2026-12-02",
     "rank": 2,
