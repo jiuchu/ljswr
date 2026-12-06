@@ -1,7 +1,7 @@
 {
  "title": "两京十五日",
  "qipuId": "3190714930072901",
- "captured_at": "2026-12-06T08:30:31.617Z",
+ "captured_at": "2026-12-06T09:03:03.429Z",
  "calendar": {
   "rows": [
    {
@@ -132,9 +132,9 @@
   "ep_now": null,
   "ep_total": 26,
   "total_episode": 26,
-  "heat": 8678,
+  "heat": 8680,
   "publish_date": "2026-12-01 16:29"
  },
- "reserve": 2926098,
+ "reserve": 2926082,
  "errors": []
 }
