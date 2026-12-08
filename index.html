@@ -137,8 +137,7 @@ h1{font-size:clamp(2.3rem,5.4vw,3.6rem);font-weight:800;letter-spacing:.06em;lin
 .c-sub{margin-top:9px;font-size:.78rem;color:var(--dimmer);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 /* 数据滞后提示用琥珀，别用红——红在这页面上是"涨" */
 .c-sub .warn,.p-note .warn{color:#ffbe6a}
-/* 卡片脚注：豆瓣星级分布（图4那种五条杠），只在开分后才出现 */
-.c-foot{margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,255,255,.06)}
+/* 星级五条杠只在下方「豆瓣侧」画，卡片里不放（一放就把卡片撑高五行） */
 .stbar{display:grid;grid-template-columns:32px 1fr 46px;gap:8px;align-items:center;font-size:.74rem;padding:2.5px 0}
 .stbk{color:var(--dim)}
 .stbt{height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
@@ -1944,7 +1943,7 @@ function renderKPI() {
     dbOpen ? '/ ' + (dbr.max || 10) : '',
     dbOpen ? [num(dbr.count) + ' 人评价', starSummary(S.dbStats), dbTime].filter(Boolean).join(' · ')
       : dbCnt,
-    '#ffc861', '', dbOpen ? `<div class="c-foot">${starBars(S.dbStats)}</div>` : ''));
+    '#ffc861', '', ''));
   /* 豆瓣热门电视榜：同一发豆瓣回包的 realtime_hot_honor_infos[0]，名次与数值都照抄，
      数值走同一套三位有效数字（2,883,860 → 288万，跟豆瓣面板那行逐字一致）。 */
   const dHonor = (S.douban && (S.douban.realtime_hot_honor_infos || [])[0]) || null;
