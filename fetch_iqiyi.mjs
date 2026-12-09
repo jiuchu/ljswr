@@ -57,7 +57,9 @@ async function calendar() {
   };
 }
 
-/* 更新进度：看板要的那句「更新至4集/共26集」和两条放量规则原文 */
+/* 更新进度：看板要的那句「更新至4集/共26集」和两条放量规则原文。
+   收官后爱奇艺把 update_status 换成「26集全」，那条正则就匹配不上了，所以完结
+   一律认 update_info.album_finish（它在 update_info 里，不在 base_data 顶层）。 */
 async function progress() {
   const p = signed({
     entity_id: QIPU_ID, res_node: 'base_data', src: 'pca_tvg', timestamp: Date.now(),
@@ -70,15 +72,16 @@ async function progress() {
   const u = b.update_info || {};
   const total = Number(b.total_episode) || null;
   const m = String(u.update_status || '').match(/更新至\s*(\d+)\s*集\s*\/\s*共\s*(\d+)\s*集/);
+  const finished = !!u.album_finish;
   return {
     update_status: String(u.update_status || ''),
     update_notification: String(u.update_notification || ''),
     display_update_notification: String(u.display_update_notification || ''),
     extra_tip: String(u.extra_tip || ''),
-    ep_now: m ? Number(m[1]) : null,
+    ep_now: m ? Number(m[1]) : (finished ? (total || null) : null),
     ep_total: m ? Number(m[2]) : (total || null),
     total_episode: total,
-    album_finish: b.album_finish,
+    album_finish: finished,
     heat: Number(b.heat) || null,
     publish_date: String(b.publish_date || ''),
   };
