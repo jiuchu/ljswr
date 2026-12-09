@@ -1,22 +1,22 @@
 {
   "name": "两京十五日",
   "nameId": 8757221,
-  "at": "2026-12-09 12:30",
+  "at": "2026-12-09 16:30",
   "atDay": "2026-12-09",
-  "fetchedAt": "2026-12-09T04:30:39.789Z",
-  "runs": 106,
+  "fetchedAt": "2026-12-09T08:30:45.633Z",
+  "runs": 107,
   "board": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "size": 30,
     "inBoard": true
   },
   "inBoard": true,
   "latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "rank": 2,
-    "share": 13.2,
+    "share": 12.3,
     "level": "S+",
-    "occurDays": 18,
+    "occurDays": 19,
     "dayPlatform": "iqiyi",
     "nameId": 8757221,
     "ep": {
@@ -25,14 +25,14 @@
     }
   },
   "stage": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "bands": {
       "A": {
         "min": 785856,
         "max": 3534301
       },
       "A+": {
-        "min": 3563572,
+        "min": 3590506,
         "max": 9708590
       },
       "B": {
@@ -345,18 +345,34 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 2,
-      "share": 13.2,
+      "rank": null,
+      "share": null,
       "level": "S+",
-      "occurDays": 18,
+      "nameId": 8757221,
+      "at": "2026-12-09 16:30",
+      "revisedAt": "2026-12-09 16:30"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": null,
+      "share": null,
+      "level": "S+",
+      "nameId": 8757221,
+      "at": "2026-12-09 16:30"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 2,
+      "share": 12.3,
+      "level": "S+",
+      "occurDays": 19,
       "dayPlatform": "iqiyi",
       "nameId": 8757221,
       "ep": {
         "max": 26,
         "notvip": 26
       },
-      "at": "2026-12-09 12:30",
-      "revisedAt": "2026-12-09 12:30"
+      "at": "2026-12-09 16:30"
     }
   ],
   "fixes": [
@@ -1205,6 +1221,12 @@
       "from": "null/S+",
       "to": "13.2/S+",
       "at": "2026-12-09 12:30"
+    },
+    {
+      "date": "2026-12-07",
+      "from": "13.2/S+",
+      "to": "null/S+",
+      "at": "2026-12-09 16:30"
     }
   ]
 }
