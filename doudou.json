@@ -1,21 +1,21 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-09 18:30",
-  "fetchedAt": "2026-12-09T10:30:32.643Z",
-  "runs": 845,
+  "at": "2026-12-09 19:00",
+  "fetchedAt": "2026-12-09T11:00:37.746Z",
+  "runs": 846,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 16:00 - 17:00",
+      "label": "小时榜 17:00 - 18:00",
       "range": "2026-12-09 周三 — 2026-12-09 周三",
-      "active": "2026-12-09 17:00",
-      "version": 25922,
+      "active": "2026-12-09 18:00",
+      "version": 25923,
       "size": 20,
-      "rank": 5,
-      "score": 42404701,
-      "wannaSee": 74422,
-      "comments": 182528,
+      "rank": 6,
+      "score": 41530877,
+      "wannaSee": 74435,
+      "comments": 182596,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -23,15 +23,15 @@
       "top": [
         {
           "title": "此刻的生活",
-          "score": 126174541
+          "score": 126140566
         },
         {
           "title": "云初令",
-          "score": 54850416
+          "score": 54763723
         },
         {
           "title": "疾风劲草",
-          "score": 49773703
+          "score": 47766318
         }
       ]
     },
@@ -43,10 +43,10 @@
       "active": "2026-12-08 14:00",
       "version": 1093,
       "size": 20,
-      "rank": 5,
+      "rank": 6,
       "score": 62726614,
-      "wannaSee": 74422,
-      "comments": 182528,
+      "wannaSee": 74435,
+      "comments": 182596,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -74,10 +74,10 @@
       "active": "2026-12-07 14:00",
       "version": 156,
       "size": 20,
-      "rank": 5,
+      "rank": 6,
       "score": 105484035,
-      "wannaSee": 74422,
-      "comments": 182528,
+      "wannaSee": 74435,
+      "comments": 182596,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
@@ -231,9 +231,9 @@
     },
     {
       "hour": "小时榜 17:00 - 18:00",
-      "at": "2026-12-08T11:30:30.125Z",
-      "rank": 2,
-      "score": 42082812
+      "at": "2026-12-09T11:00:37.746Z",
+      "rank": 6,
+      "score": 41530877
     },
     {
       "hour": "小时榜 18:00 - 19:00",
@@ -403,7 +403,7 @@
       "date": "2026-12-09",
       "xhsRank": 1,
       "xhsScore": 6804847,
-      "dyDailyRank": 5,
+      "dyDailyRank": 6,
       "dyDailyScore": 62726614
     }
   ],
