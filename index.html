@@ -1823,6 +1823,10 @@ function renderHero() {
   const j = F('iqiyi'), p = (j && j.progress) || {};
   const total = p.ep_total || p.total_episode || CONFIG.episodes;
   const now = p.ep_now == null ? null : p.ep_now;
+  /* 收官后爱奇艺不再回「更新至X集/共Y集」，ep_now 会是空，所以完结认档案里的
+     album_finish；旧档案没这个键时退回「分子已经追上分母」那一判。 */
+  const shown = now != null ? now : (p.album_finish === true ? total : null);
+  S.epDone = p.album_finish === true || (shown != null && total != null && shown >= total);
   const db = S.douban || {};
   const epMin = String((db.durations || [])[0] || '').match(/\d+/);
   document.getElementById('chips').innerHTML = [
@@ -1836,11 +1840,10 @@ function renderHero() {
   ].filter(Boolean).join('');
   document.getElementById('byline').innerHTML =
     `原著 <b>马伯庸</b> · 作者 <a href="https://weibo.com/u/2136166244" target="_blank" rel="noopener">九处</a>`;
-  const pct = now == null ? 0 : Math.min(100, now / total * 100);
-  S.epDone = now != null && now >= total;
+  const pct = shown == null ? 0 : Math.min(100, shown / total * 100);
   /* 总集数本来就写在这句的分母里，chip 那格「共 26 集」是重复，删了；
      单集时长是同一件事的另一半，跟着排在这句后面。 */
-  document.getElementById('marchTxt').innerHTML = `已播 <b>${now == null ? '—' : now}</b> / ${total} 集`
+  document.getElementById('marchTxt').innerHTML = `已播 <b>${shown == null ? '—' : shown}</b> / ${total} 集`
     + (epMin ? ` · 单集 <b>${epMin[0]}</b> 分钟` : '');
   document.getElementById('marchFill').style.width = pct + '%';
   document.getElementById('marchHead').style.left = pct + '%';
