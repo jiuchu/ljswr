@@ -1833,7 +1833,7 @@ function renderHero() {
     `<span class="chip chip-theatre"><img referrerpolicy="no-referrer" src="${CONFIG.theatre.logo}" alt="${esc(CONFIG.theatre.name)}"></span>`,
     `<span class="chip">${CONFIG.iqiyiTags.map(esc).join(' / ')}</span>`,
     `<span class="chip">首播 <b>${esc(CONFIG.premiereDate)}</b> ${esc(CONFIG.vipTime)}</span>`,
-    `<span class="chip">会员 <b>${esc((p.update_notification || '每日' + CONFIG.vipTime + '更新2集')).replace('VIP会员', '')}</b></span>`,
+    S.epDone ? '' : `<span class="chip">会员 <b>${esc((p.update_notification || '每日' + CONFIG.vipTime + '更新2集')).replace('VIP会员', '')}</b></span>`,
     `<span class="chip">电视 <b>CCTV-8</b></span>`,
     `<span class="chip">导演 <b>张黎</b></span>`,
     `<span class="chip">领衔主演 <b>傅诗淇（成毅）</b></span>`
@@ -1849,16 +1849,25 @@ function renderHero() {
   document.getElementById('marchHead').style.left = pct + '%';
   document.getElementById('marchCdown').textContent =
     S.epDone ? '已收官' : '距下一次会员更新 ' + cdownText();
-  const cal = (j && j.calendar && j.calendar.rows) || [];
-  const calTail = ((j && j.calendar && j.calendar.tail) || '').replace(/[<>]/g, '').trim();
-  const seg = [];
-  const tv = tvLine();
-  if (tv) seg.push(tv);
-  seg.push(cal.length
-    ? `未来七天：${cal.map(r => `${esc(r.label)} ${esc(r.vip || '—')}`).join(' · ')}` +
-      (calTail ? ` · 「${esc(calTail)}」` : '')
-    : '更新时间表档案未到');
-  document.getElementById('marchSub').innerHTML = seg.join(' ｜ ');
+  const sub = document.getElementById('marchSub');
+  /* 「今日排播 + 未来七天」两句都是追更语义，收官之后日历整段都是过去日期，
+     留着只会让人以为还要播，所以收官时整段不收进版面。 */
+  if (S.epDone) {
+    sub.style.display = 'none';
+    sub.innerHTML = '';
+  } else {
+    sub.style.display = '';
+    const cal = (j && j.calendar && j.calendar.rows) || [];
+    const calTail = ((j && j.calendar && j.calendar.tail) || '').replace(/[<>]/g, '').trim();
+    const seg = [];
+    const tv = tvLine();
+    if (tv) seg.push(tv);
+    seg.push(cal.length
+      ? `未来七天：${cal.map(r => `${esc(r.label)} ${esc(r.vip || '—')}`).join(' · ')}` +
+        (calTail ? ` · 「${esc(calTail)}」` : '')
+      : '更新时间表档案未到');
+    sub.innerHTML = seg.join(' ｜ ');
+  }
 }
 /* stats 是升序的 1星→5星占比，页面上从上往下画要翻过来 */
 const STAR_NAMES = ['1星', '2星', '3星', '4星', '5星'];
