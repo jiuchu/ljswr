@@ -421,7 +421,7 @@ footer a{color:var(--gold);text-decoration:none;border-bottom:1px dashed rgba(25
     </div>
   </section>
 
-  <div class="sec-title">网播端 <span>· 爱奇艺飙升榜 / 更新时间表</span></div>
+  <div class="sec-title">网播端 <span id="netSub">· 爱奇艺飙升榜 / 更新时间表</span></div>
   <section class="grid2">
     <div class="panel wide">
       <div class="p-head">
@@ -432,7 +432,7 @@ footer a{color:var(--gold);text-decoration:none;border-bottom:1px dashed rgba(25
       <div id="sgMine"></div>
       <div class="p-note" id="sgRule">—</div>
     </div>
-    <div class="panel wide">
+    <div class="panel wide" id="iqyCalPanel">
       <div class="p-head">
         <div class="p-title"><i></i>更新时间表</div>
         <div class="p-note" id="iqyCalNote">—</div>
@@ -1868,6 +1868,12 @@ function renderHero() {
       : '更新时间表档案未到');
     sub.innerHTML = seg.join(' ｜ ');
   }
+  /* 「更新时间表」那张卡说的也是同一件追更的事，收官后表里每一行都是过去日期，
+     所以整张一起收。写在 renderHero 而不是 renderIqiyi 里，是因为有一批渲染是
+     先 renderIqiyi 后 renderHero，那时 S.epDone 还没算出来。 */
+  document.getElementById('iqyCalPanel').style.display = S.epDone ? 'none' : '';
+  document.getElementById('netSub').textContent =
+    S.epDone ? '· 爱奇艺飙升榜' : '· 爱奇艺飙升榜 / 更新时间表';
 }
 /* stats 是升序的 1星→5星占比，页面上从上往下画要翻过来 */
 const STAR_NAMES = ['1星', '2星', '3星', '4星', '5星'];
