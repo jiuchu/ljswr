@@ -1,37 +1,37 @@
 {
   "title": "两京十五日",
-  "at": "2026-12-11 00:00",
-  "fetchedAt": "2026-12-10T16:00:33.642Z",
-  "runs": 904,
+  "at": "2026-12-11 00:30",
+  "fetchedAt": "2026-12-10T16:30:38.980Z",
+  "runs": 905,
   "dy": [
     {
       "id": "dyRealTime",
       "name": "抖音剧集实时榜",
-      "label": "小时榜 19:00 - 20:00",
+      "label": "小时榜 22:00 - 23:00",
       "range": "2026-12-10 周四 — 2026-12-10 周四",
-      "active": "2026-12-10 20:00",
-      "version": 25949,
+      "active": "2026-12-10 23:00",
+      "version": 25952,
       "size": 20,
       "rank": 4,
-      "score": 38963760,
-      "wannaSee": 74932,
-      "comments": 184505,
+      "score": 33964732,
+      "wannaSee": 74939,
+      "comments": 184515,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
       "releaseDate": "2026-11-20",
       "top": [
         {
-          "title": "此刻的生活",
-          "score": 156389142
+          "title": "云初令",
+          "score": 142829675
         },
         {
-          "title": "云初令",
-          "score": 146381038
+          "title": "此刻的生活",
+          "score": 138524468
         },
         {
           "title": "疾风劲草",
-          "score": 41833729
+          "score": 35084816
         }
       ]
     },
@@ -45,20 +45,20 @@
       "size": 20,
       "rank": 4,
       "score": 47805269,
-      "wannaSee": 74932,
-      "comments": 184505,
+      "wannaSee": 74939,
+      "comments": 184515,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
       "releaseDate": "2026-11-20",
       "top": [
         {
-          "title": "此刻的生活",
-          "score": 145569608
-        },
-        {
           "title": "云初令",
           "score": 76447309
+        },
+        {
+          "title": "此刻的生活",
+          "score": 145569608
         },
         {
           "title": "疾风劲草",
@@ -76,20 +76,20 @@
       "size": 20,
       "rank": 4,
       "score": 105484035,
-      "wannaSee": 74932,
-      "comments": 184505,
+      "wannaSee": 74939,
+      "comments": 184515,
       "episodes": 26,
       "actors": "成毅 / 王和 / 张凯莹",
       "tags": "古装",
       "releaseDate": "2026-11-20",
       "top": [
         {
-          "title": "此刻的生活",
-          "score": 87398405
-        },
-        {
           "title": "云初令",
           "score": 36509887
+        },
+        {
+          "title": "此刻的生活",
+          "score": 87398405
         },
         {
           "title": "疾风劲草",
@@ -100,29 +100,29 @@
   ],
   "xhs": {
     "name": "小红书剧集榜",
-    "statDate": "2026-12-10",
+    "statDate": "2026-12-11",
     "size": 10,
     "rank": 3,
-    "score": 6079784,
-    "discuss": 61080,
-    "totalView": 580105791,
-    "totalDiscuss": 3764470,
-    "trend": "DOWN",
-    "rankDelta": 2,
+    "score": 5447004,
+    "discuss": 50998,
+    "totalView": 585552795,
+    "totalDiscuss": 3815468,
+    "trend": "FLAT",
+    "rankDelta": 0,
     "actors": "成毅",
     "tags": "古装/剧情",
     "top": [
       {
         "title": "云初令",
-        "score": 18014429
+        "score": 32776599
       },
       {
         "title": "甄嬛传",
-        "score": 8926949
+        "score": 7989374
       },
       {
         "title": "两京十五日",
-        "score": 6079784
+        "score": 5447004
       }
     ]
   },
@@ -261,9 +261,9 @@
     },
     {
       "hour": "小时榜 22:00 - 23:00",
-      "at": "2026-12-09T17:00:52.168Z",
-      "rank": 5,
-      "score": 36428542
+      "at": "2026-12-10T16:30:38.980Z",
+      "rank": 4,
+      "score": 33964732
     },
     {
       "hour": "小时榜 23:00 - 00:00",
@@ -410,6 +410,13 @@
       "date": "2026-12-10",
       "xhsRank": 3,
       "xhsScore": 6079784,
+      "dyDailyRank": 4,
+      "dyDailyScore": 47805269
+    },
+    {
+      "date": "2026-12-11",
+      "xhsRank": 3,
+      "xhsScore": 5447004,
       "dyDailyRank": 4,
       "dyDailyScore": 47805269
     }
