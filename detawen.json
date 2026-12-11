@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-11T08:30:41.319Z",
+ "captured_at": "2026-12-11T12:30:46.510Z",
  "stamp": {
   "real_date": "2026-12-11",
-  "real_time": "2026-12-11 16:30",
+  "real_time": "2026-12-11 20:30",
   "db_date": "2026-12-11",
-  "update_time": "2026-12-11 16:30"
+  "update_time": "2026-12-11 20:30"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -16,20 +16,20 @@
   "onair": [
    {
     "rank": 1,
+    "name": "云初令",
+    "idx": 2.109,
+    "trend": "up"
+   },
+   {
+    "rank": 2,
     "name": "此刻的生活",
     "idx": 2.097,
     "trend": "up"
    },
    {
-    "rank": 2,
-    "name": "云初令",
-    "idx": 1.925,
-    "trend": "down"
-   },
-   {
     "rank": 3,
     "name": "疾风劲草",
-    "idx": 1.553,
+    "idx": 1.55,
     "trend": "down"
    },
    {
@@ -126,15 +126,15 @@
    },
    {
     "rank": 9,
-    "name": "第二十八年春",
-    "idx": 0.407,
-    "trend": "up"
-   },
-   {
-    "rank": 10,
     "name": "金枝",
     "idx": 0.407,
     "trend": "down"
+   },
+   {
+    "rank": 10,
+    "name": "第二十八年春",
+    "idx": 0.407,
+    "trend": "up"
    }
   ]
  },
@@ -155,38 +155,38 @@
    {
     "actor": "成毅",
     "role": "朱瞻基",
-    "contribute": 0.5148,
-    "yiren": 0.5369
+    "contribute": 0.4596,
+    "yiren": 0.4861
    },
    {
     "actor": "林更新",
     "role": "吴定缘",
-    "contribute": 0.1503,
-    "yiren": 1
-   },
-   {
-    "actor": "姜珮瑶",
-    "role": "苏荆溪",
-    "contribute": 0.0732,
-    "yiren": 1
+    "contribute": 0.1729,
+    "yiren": 0.6067
    },
    {
     "actor": "吴幸键",
     "role": "于谦",
-    "contribute": 0.0589,
-    "yiren": 0.7066
+    "contribute": 0.0887,
+    "yiren": 0.3034
    },
    {
-    "actor": "张凯莹",
-    "role": "吴玉露",
-    "contribute": 0.0427,
-    "yiren": 1
+    "actor": "姜珮瑶",
+    "role": "苏荆溪",
+    "contribute": 0.0787,
+    "yiren": 0.5592
+   },
+   {
+    "actor": "陈数",
+    "role": "张皇后",
+    "contribute": 0.0422,
+    "yiren": 0.4201
    }
   ]
  },
  "paid": {
-  "date": "2026-12-09",
-  "update_time": "2026-12-10 17:28",
+  "date": "2026-12-10",
+  "update_time": "2026-12-11 18:13",
   "labels": [
    "观众包场",
    "云周边",
@@ -197,7 +197,7 @@
    {
     "rank": 1,
     "name": "云初令",
-    "daily": "1千万+",
+    "daily": "300万+",
     "cumulative": "1千万+"
    },
    {
@@ -232,25 +232,19 @@
    },
    {
     "rank": 7,
-    "name": "十万狂花入梦来",
-    "daily": "5千以下",
-    "cumulative": "100万+"
-   },
-   {
-    "rank": 8,
     "name": "风生水起",
     "daily": "0",
     "cumulative": "10万+"
    },
    {
-    "rank": 9,
+    "rank": 8,
     "name": "第五名发家",
     "daily": "0",
     "cumulative": "10万+"
    },
    {
-    "rank": 10,
-    "name": "偶然回来的一天",
+    "rank": 9,
+    "name": "你好我是警察",
     "daily": "0",
     "cumulative": "1万+"
    }
@@ -1893,32 +1887,32 @@
     {
      "actor": "成毅",
      "role": "朱瞻基",
-     "contribute": 0.5148,
-     "yiren": 0.5369
+     "contribute": 0.4596,
+     "yiren": 0.4861
     },
     {
      "actor": "林更新",
      "role": "吴定缘",
-     "contribute": 0.1503,
-     "yiren": 1
-    },
-    {
-     "actor": "姜珮瑶",
-     "role": "苏荆溪",
-     "contribute": 0.0732,
-     "yiren": 1
+     "contribute": 0.1729,
+     "yiren": 0.6067
     },
     {
      "actor": "吴幸键",
      "role": "于谦",
-     "contribute": 0.0589,
-     "yiren": 0.7066
+     "contribute": 0.0887,
+     "yiren": 0.3034
     },
     {
-     "actor": "张凯莹",
-     "role": "吴玉露",
-     "contribute": 0.0427,
-     "yiren": 1
+     "actor": "姜珮瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0787,
+     "yiren": 0.5592
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.0422,
+     "yiren": 0.4201
     }
    ]
   }
