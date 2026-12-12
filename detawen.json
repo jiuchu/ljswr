@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-11T12:30:46.510Z",
+ "captured_at": "2026-12-12T00:30:41.629Z",
  "stamp": {
-  "real_date": "2026-12-11",
-  "real_time": "2026-12-11 20:30",
+  "real_date": "2026-12-12",
+  "real_time": "2026-12-12 08:30",
   "db_date": "2026-12-11",
-  "update_time": "2026-12-11 20:30"
+  "update_time": "2026-12-12 08:30"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -126,15 +126,15 @@
    },
    {
     "rank": 9,
-    "name": "金枝",
-    "idx": 0.407,
-    "trend": "down"
-   },
-   {
-    "rank": 10,
     "name": "第二十八年春",
     "idx": 0.407,
     "trend": "up"
+   },
+   {
+    "rank": 10,
+    "name": "金枝",
+    "idx": 0.407,
+    "trend": "down"
    }
   ]
  },
@@ -1872,6 +1872,52 @@
   },
   {
    "d": "2026-12-11",
+   "board": "onair",
+   "rank": 4,
+   "idx": 1.524,
+   "trend": "down",
+   "platform": "爱奇艺",
+   "tv": [
+    "CCTV8"
+   ],
+   "web": [
+    "爱奇艺"
+   ],
+   "roles": [
+    {
+     "actor": "成毅",
+     "role": "朱瞻基",
+     "contribute": 0.4596,
+     "yiren": 0.4861
+    },
+    {
+     "actor": "林更新",
+     "role": "吴定缘",
+     "contribute": 0.1729,
+     "yiren": 0.6067
+    },
+    {
+     "actor": "吴幸键",
+     "role": "于谦",
+     "contribute": 0.0887,
+     "yiren": 0.3034
+    },
+    {
+     "actor": "姜珮瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0787,
+     "yiren": 0.5592
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.0422,
+     "yiren": 0.4201
+    }
+   ]
+  },
+  {
+   "d": "2026-12-12",
    "board": "onair",
    "rank": 4,
    "idx": 1.524,
