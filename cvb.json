@@ -1,21 +1,21 @@
 {
   "name": "两京十五日",
-  "at": "2026-12-13 21:40",
-  "atDay": "2026-12-13",
-  "fetchedAt": "2026-12-13T13:40:02.375Z",
-  "runs": 23,
+  "at": "2026-12-14 18:40",
+  "atDay": "2026-12-14",
+  "fetchedAt": "2026-12-14T10:40:51.310Z",
+  "runs": 24,
   "available": {
-    "from": "2026-12-06",
-    "to": "2026-12-12",
+    "from": "2026-12-07",
+    "to": "2026-12-13",
     "days": 7
   },
   "board": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "size": 10,
-    "inBoard": true,
+    "inBoard": false,
     "top": "此刻的生活"
   },
-  "inBoard": true,
+  "inBoard": false,
   "latest": {
     "date": "2026-12-12",
     "rank": 7,
