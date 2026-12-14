@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-14T08:30:53.922Z",
+ "captured_at": "2026-12-14T12:30:43.966Z",
  "stamp": {
   "real_date": "2026-12-14",
-  "real_time": "2026-12-14 16:30",
+  "real_time": "2026-12-14 20:30",
   "db_date": "2026-12-14",
-  "update_time": "2026-12-14 16:30"
+  "update_time": "2026-12-14 20:30"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -185,8 +185,8 @@
   ]
  },
  "paid": {
-  "date": "2026-12-12",
-  "update_time": "2026-12-14 14:04",
+  "date": "2026-12-13",
+  "update_time": "2026-12-14 18:17",
   "labels": [
    "观众包场",
    "云周边",
@@ -203,14 +203,14 @@
    {
     "rank": 2,
     "name": "云初令",
-    "daily": "200万+",
+    "daily": "100万+",
     "cumulative": "2千万+"
    },
    {
     "rank": 3,
     "name": "疾风劲草",
     "daily": "100万+",
-    "cumulative": "500万+"
+    "cumulative": "1千万+"
    },
    {
     "rank": 4,
@@ -234,7 +234,7 @@
     "rank": 7,
     "name": "不为人知的故事",
     "daily": "1万+",
-    "cumulative": "200万+"
+    "cumulative": "100万+"
    },
    {
     "rank": 8,
