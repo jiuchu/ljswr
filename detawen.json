@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-15T08:30:46.063Z",
+ "captured_at": "2026-12-15T10:55:15.951Z",
  "stamp": {
   "real_date": "2026-12-15",
-  "real_time": "2026-12-15 16:30",
+  "real_time": "2026-12-15 18:55",
   "db_date": "2026-12-15",
-  "update_time": "2026-12-15 16:30"
+  "update_time": "2026-12-15 18:55"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -17,13 +17,13 @@
    {
     "rank": 1,
     "name": "此刻的生活",
-    "idx": 1.938,
+    "idx": 1.935,
     "trend": "down"
    },
    {
     "rank": 2,
     "name": "云初令",
-    "idx": 1.932,
+    "idx": 1.931,
     "trend": "down"
    },
    {
@@ -40,20 +40,20 @@
    },
    {
     "rank": 5,
-    "name": "疾风劲草",
-    "idx": 1.349,
+    "name": "古乐风华录",
+    "idx": 1.353,
     "trend": "down"
    },
    {
     "rank": 6,
-    "name": "嫁金钗",
-    "idx": 1.225,
-    "trend": "up"
+    "name": "疾风劲草",
+    "idx": 1.346,
+    "trend": "down"
    },
    {
     "rank": 7,
-    "name": "小城良方",
-    "idx": 1.221,
+    "name": "嫁金钗",
+    "idx": 1.207,
     "trend": "up"
    },
    {
@@ -64,14 +64,14 @@
    },
    {
     "rank": 9,
-    "name": "兰香如故",
-    "idx": 1.129,
-    "trend": "down"
+    "name": "小城良方",
+    "idx": 1.157,
+    "trend": "flat"
    },
    {
     "rank": 10,
-    "name": "早春晴朗",
-    "idx": 1.077,
+    "name": "兰香如故",
+    "idx": 1.129,
     "trend": "down"
    }
   ],
@@ -85,7 +85,7 @@
    {
     "rank": 2,
     "name": "金枝",
-    "idx": 0.543,
+    "idx": 0.521,
     "trend": "up"
    },
    {
@@ -155,38 +155,38 @@
    {
     "actor": "成毅",
     "role": "朱瞻基",
-    "contribute": 0.4402,
-    "yiren": 0.5932
+    "contribute": 0.4266,
+    "yiren": 0.5121
    },
    {
     "actor": "林更新",
     "role": "吴定缘",
-    "contribute": 0.2109,
-    "yiren": 1
-   },
-   {
-    "actor": "姜珮瑶",
-    "role": "苏荆溪",
-    "contribute": 0.0756,
-    "yiren": 1
+    "contribute": 0.1991,
+    "yiren": 0.6986
    },
    {
     "actor": "吴幸键",
     "role": "于谦",
-    "contribute": 0.0668,
-    "yiren": 0.1765
+    "contribute": 0.0913,
+    "yiren": 0.2741
    },
    {
-    "actor": "张凯莹",
-    "role": "吴玉露",
-    "contribute": 0.045,
-    "yiren": 1
+    "actor": "姜珮瑶",
+    "role": "苏荆溪",
+    "contribute": 0.0794,
+    "yiren": 0.585
+   },
+   {
+    "actor": "陈数",
+    "role": "张皇后",
+    "contribute": 0.042,
+    "yiren": 0.4091
    }
   ]
  },
  "paid": {
-  "date": "2026-12-13",
-  "update_time": "2026-12-14 18:17",
+  "date": "2026-12-14",
+  "update_time": "2026-12-15 18:29",
   "labels": [
    "观众包场",
    "云周边",
@@ -198,7 +198,7 @@
     "rank": 1,
     "name": "此刻的生活",
     "daily": "300万+",
-    "cumulative": "2千万+"
+    "cumulative": "3千万+"
    },
    {
     "rank": 2,
@@ -214,25 +214,25 @@
    },
    {
     "rank": 4,
+    "name": "古乐风华录",
+    "daily": "50万+",
+    "cumulative": "500万+"
+   },
+   {
+    "rank": 5,
     "name": "多喜一家人",
     "daily": "10万+",
     "cumulative": "500万+"
    },
    {
-    "rank": 5,
-    "name": "火场追凶",
-    "daily": "10万+",
+    "rank": 6,
+    "name": "不为人知的故事",
+    "daily": "1万+",
     "cumulative": "100万+"
    },
    {
-    "rank": 6,
-    "name": "古乐风华录",
-    "daily": "1万+",
-    "cumulative": "500万+"
-   },
-   {
     "rank": 7,
-    "name": "不为人知的故事",
+    "name": "火场追凶",
     "daily": "1万+",
     "cumulative": "100万+"
    },
@@ -2071,32 +2071,32 @@
     {
      "actor": "成毅",
      "role": "朱瞻基",
-     "contribute": 0.4402,
-     "yiren": 0.5932
+     "contribute": 0.4266,
+     "yiren": 0.5121
     },
     {
      "actor": "林更新",
      "role": "吴定缘",
-     "contribute": 0.2109,
-     "yiren": 1
-    },
-    {
-     "actor": "姜珮瑶",
-     "role": "苏荆溪",
-     "contribute": 0.0756,
-     "yiren": 1
+     "contribute": 0.1991,
+     "yiren": 0.6986
     },
     {
      "actor": "吴幸键",
      "role": "于谦",
-     "contribute": 0.0668,
-     "yiren": 0.1765
+     "contribute": 0.0913,
+     "yiren": 0.2741
     },
     {
-     "actor": "张凯莹",
-     "role": "吴玉露",
-     "contribute": 0.045,
-     "yiren": 1
+     "actor": "姜珮瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0794,
+     "yiren": 0.585
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.042,
+     "yiren": 0.4091
     }
    ]
   }
