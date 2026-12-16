@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-16T08:30:40.353Z",
+ "captured_at": "2026-12-16T12:30:46.810Z",
  "stamp": {
   "real_date": "2026-12-16",
-  "real_time": "2026-12-16 16:30",
+  "real_time": "2026-12-16 20:30",
   "db_date": "2026-12-16",
-  "update_time": "2026-12-16 16:30"
+  "update_time": "2026-12-16 20:30"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -34,44 +34,44 @@
    },
    {
     "rank": 4,
+    "name": "古乐风华录",
+    "idx": 1.208,
+    "trend": "down"
+   },
+   {
+    "rank": 5,
     "name": "兰香如故",
     "idx": 1.196,
     "trend": "up"
    },
    {
-    "rank": 5,
+    "rank": 6,
+    "name": "新聊斋",
+    "idx": 1.182,
+    "trend": "flat"
+   },
+   {
+    "rank": 7,
     "name": "嫁金钗",
-    "idx": 1.177,
+    "idx": 1.169,
     "trend": "down"
    },
    {
-    "rank": 6,
+    "rank": 8,
+    "name": "疾风劲草",
+    "idx": 1.137,
+    "trend": "down"
+   },
+   {
+    "rank": 9,
     "name": "小城良方",
     "idx": 1.08,
     "trend": "down"
    },
    {
-    "rank": 7,
+    "rank": 10,
     "name": "多喜一家人",
     "idx": 1.064,
-    "trend": "up"
-   },
-   {
-    "rank": 8,
-    "name": "谷雨",
-    "idx": 1.041,
-    "trend": "up"
-   },
-   {
-    "rank": 9,
-    "name": "疾风劲草",
-    "idx": 0.987,
-    "trend": "down"
-   },
-   {
-    "rank": 10,
-    "name": "今天是太阳雨",
-    "idx": 0.981,
     "trend": "up"
    }
   ],
@@ -96,15 +96,15 @@
    },
    {
     "rank": 4,
-    "name": "咸鱼飞升",
-    "idx": 0.432,
+    "name": "铁证",
+    "idx": 0.373,
     "trend": "up"
    },
    {
     "rank": 5,
-    "name": "铁证",
+    "name": "浮生",
     "idx": 0.373,
-    "trend": "up"
+    "trend": "flat"
    },
    {
     "rank": 6,
@@ -114,27 +114,27 @@
    },
    {
     "rank": 7,
-    "name": "浮生",
-    "idx": 0.373,
-    "trend": "flat"
-   },
-   {
-    "rank": 8,
     "name": "隐瞒之事",
     "idx": 0.372,
     "trend": "down"
    },
    {
-    "rank": 9,
+    "rank": 8,
     "name": "好女无双",
     "idx": 0.363,
     "trend": "up"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "name": "家有七郎",
     "idx": 0.361,
     "trend": "up"
+   },
+   {
+    "rank": 10,
+    "name": "轨迹",
+    "idx": 0.343,
+    "trend": "down"
    }
   ]
  },
@@ -155,32 +155,32 @@
    {
     "actor": "成毅",
     "role": "朱瞻基",
-    "contribute": 0.4697,
-    "yiren": 0.558
+    "contribute": 0.4371,
+    "yiren": 0.5
    },
    {
     "actor": "林更新",
     "role": "吴定缘",
-    "contribute": 0.1845,
-    "yiren": 1
-   },
-   {
-    "actor": "姜珮瑶",
-    "role": "苏荆溪",
-    "contribute": 0.0767,
-    "yiren": 0.5
+    "contribute": 0.1975,
+    "yiren": 0.6767
    },
    {
     "actor": "吴幸键",
     "role": "于谦",
-    "contribute": 0.0614,
-    "yiren": 0.5
+    "contribute": 0.0885,
+    "yiren": 0.2756
    },
    {
-    "actor": "张凯莹",
-    "role": "吴玉露",
-    "contribute": 0.0464,
-    "yiren": 1
+    "actor": "姜珮瑶",
+    "role": "苏荆溪",
+    "contribute": 0.0792,
+    "yiren": 0.576
+   },
+   {
+    "actor": "陈数",
+    "role": "张皇后",
+    "contribute": 0.0424,
+    "yiren": 0.41
    }
   ]
  },
@@ -2117,32 +2117,32 @@
     {
      "actor": "成毅",
      "role": "朱瞻基",
-     "contribute": 0.4697,
-     "yiren": 0.558
+     "contribute": 0.4371,
+     "yiren": 0.5
     },
     {
      "actor": "林更新",
      "role": "吴定缘",
-     "contribute": 0.1845,
-     "yiren": 1
-    },
-    {
-     "actor": "姜珮瑶",
-     "role": "苏荆溪",
-     "contribute": 0.0767,
-     "yiren": 0.5
+     "contribute": 0.1975,
+     "yiren": 0.6767
     },
     {
      "actor": "吴幸键",
      "role": "于谦",
-     "contribute": 0.0614,
-     "yiren": 0.5
+     "contribute": 0.0885,
+     "yiren": 0.2756
     },
     {
-     "actor": "张凯莹",
-     "role": "吴玉露",
-     "contribute": 0.0464,
-     "yiren": 1
+     "actor": "姜珮瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0792,
+     "yiren": 0.576
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.0424,
+     "yiren": 0.41
     }
    ]
   }
