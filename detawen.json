@@ -1,11 +1,11 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-16T12:30:46.810Z",
+ "captured_at": "2026-12-16T21:52:01.427Z",
  "stamp": {
-  "real_date": "2026-12-16",
-  "real_time": "2026-12-16 20:30",
+  "real_date": "2026-12-17",
+  "real_time": "2026-12-17 05:52",
   "db_date": "2026-12-16",
-  "update_time": "2026-12-16 20:30"
+  "update_time": "2026-12-17 05:52"
  },
  "archive": {
   "earliest": "2018-08-06",
@@ -96,21 +96,21 @@
    },
    {
     "rank": 4,
+    "name": "告别信",
+    "idx": 0.373,
+    "trend": "down"
+   },
+   {
+    "rank": 5,
     "name": "铁证",
     "idx": 0.373,
     "trend": "up"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "name": "浮生",
     "idx": 0.373,
     "trend": "flat"
-   },
-   {
-    "rank": 6,
-    "name": "告别信",
-    "idx": 0.373,
-    "trend": "down"
    },
    {
     "rank": 7,
@@ -2102,6 +2102,52 @@
   },
   {
    "d": "2026-12-16",
+   "board": "onair",
+   "rank": 3,
+   "idx": 1.532,
+   "trend": "down",
+   "platform": "爱奇艺",
+   "tv": [
+    "CCTV8"
+   ],
+   "web": [
+    "爱奇艺"
+   ],
+   "roles": [
+    {
+     "actor": "成毅",
+     "role": "朱瞻基",
+     "contribute": 0.4371,
+     "yiren": 0.5
+    },
+    {
+     "actor": "林更新",
+     "role": "吴定缘",
+     "contribute": 0.1975,
+     "yiren": 0.6767
+    },
+    {
+     "actor": "吴幸键",
+     "role": "于谦",
+     "contribute": 0.0885,
+     "yiren": 0.2756
+    },
+    {
+     "actor": "姜珮瑶",
+     "role": "苏荆溪",
+     "contribute": 0.0792,
+     "yiren": 0.576
+    },
+    {
+     "actor": "陈数",
+     "role": "张皇后",
+     "contribute": 0.0424,
+     "yiren": 0.41
+    }
+   ]
+  },
+  {
+   "d": "2026-12-17",
    "board": "onair",
    "rank": 3,
    "idx": 1.532,
