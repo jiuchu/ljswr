@@ -1,139 +1,139 @@
 {
  "title": "两京十五日",
- "captured_at": "2026-12-18T06:52:08.006Z",
+ "captured_at": "2026-12-18T08:30:43.385Z",
  "stamp": {
   "real_date": "2026-12-18",
-  "real_time": "2026-12-18 14:52",
-  "db_date": "2026-12-17",
-  "update_time": "2026-12-18 14:52"
+  "real_time": "2026-12-18 16:30",
+  "db_date": "2026-12-18",
+  "update_time": "2026-12-18 16:30"
  },
  "archive": {
   "earliest": "2018-08-06",
-  "latest": "2026-12-17",
-  "days": 2421
+  "latest": "2026-12-18",
+  "days": 2422
  },
  "board": {
   "onair": [
    {
     "rank": 1,
     "name": "云初令",
-    "idx": 1.973,
+    "idx": 1.866,
     "trend": "down"
    },
    {
     "rank": 2,
-    "name": "此刻的生活",
-    "idx": 1.849,
-    "trend": "down"
-   },
-   {
-    "rank": 3,
-    "name": "两京十五日",
-    "idx": 1.843,
+    "name": "新聊斋",
+    "idx": 1.851,
     "trend": "up"
    },
    {
-    "rank": 4,
-    "name": "新聊斋",
+    "rank": 3,
+    "name": "此刻的生活",
     "idx": 1.737,
+    "trend": "down"
+   },
+   {
+    "rank": 4,
+    "name": "隐瞒之事",
+    "idx": 1.602,
     "trend": "up"
    },
    {
     "rank": 5,
-    "name": "古乐风华录",
-    "idx": 1.264,
-    "trend": "up"
+    "name": "两京十五日",
+    "idx": 1.437,
+    "trend": "down"
    },
    {
     "rank": 6,
-    "name": "疾风劲草",
-    "idx": 1.252,
+    "name": "兰香如故",
+    "idx": 1.298,
     "trend": "up"
    },
    {
     "rank": 7,
-    "name": "隐瞒之事",
-    "idx": 1.205,
-    "trend": "flat"
+    "name": "疾风劲草",
+    "idx": 1.281,
+    "trend": "up"
    },
    {
     "rank": 8,
-    "name": "兰香如故",
-    "idx": 1.201,
-    "trend": "flat"
+    "name": "谷雨",
+    "idx": 1.188,
+    "trend": "up"
    },
    {
     "rank": 9,
-    "name": "小城良方",
-    "idx": 1.155,
+    "name": "嫁金钗",
+    "idx": 1.168,
     "trend": "up"
    },
    {
     "rank": 10,
-    "name": "嫁金钗",
-    "idx": 1.145,
-    "trend": "down"
+    "name": "今天是太阳雨",
+    "idx": 1.139,
+    "trend": "up"
    }
   ],
   "upcoming": [
    {
     "rank": 1,
-    "name": "百妖谱",
-    "idx": 0.645,
+    "name": "金枝",
+    "idx": 0.509,
     "trend": "up"
    },
    {
     "rank": 2,
-    "name": "曾有一个人爱我如生命",
-    "idx": 0.576,
+    "name": "十日终焉",
+    "idx": 0.452,
     "trend": "up"
    },
    {
     "rank": 3,
-    "name": "信条",
-    "idx": 0.514,
+    "name": "明日乐园",
+    "idx": 0.446,
     "trend": "up"
    },
    {
     "rank": 4,
-    "name": "来战",
-    "idx": 0.439,
-    "trend": "up"
+    "name": "百妖谱",
+    "idx": 0.406,
+    "trend": "down"
    },
    {
     "rank": 5,
-    "name": "告别信",
-    "idx": 0.374,
-    "trend": "flat"
+    "name": "铁证",
+    "idx": 0.38,
+    "trend": "up"
    },
    {
     "rank": 6,
-    "name": "十日终焉",
-    "idx": 0.372,
+    "name": "轨迹",
+    "idx": 0.356,
     "trend": "up"
    },
    {
     "rank": 7,
-    "name": "心诉",
-    "idx": 0.35,
-    "trend": "up"
+    "name": "信条",
+    "idx": 0.356,
+    "trend": "down"
    },
    {
     "rank": 8,
-    "name": "金枝",
-    "idx": 0.342,
+    "name": "剑来",
+    "idx": 0.354,
     "trend": "up"
    },
    {
     "rank": 9,
-    "name": "轨迹",
-    "idx": 0.341,
+    "name": "浮生",
+    "idx": 0.343,
     "trend": "flat"
    },
    {
     "rank": 10,
-    "name": "浮生",
-    "idx": 0.339,
+    "name": "告别信",
+    "idx": 0.342,
     "trend": "down"
    }
   ]
@@ -141,9 +141,9 @@
  "mine": {
   "d": null,
   "board": "onair",
-  "rank": 3,
-  "idx": 1.843,
-  "trend": "up",
+  "rank": 5,
+  "idx": 1.437,
+  "trend": "down",
   "platform": "爱奇艺",
   "tv": [
    "CCTV8"
@@ -155,32 +155,32 @@
    {
     "actor": "成毅",
     "role": "朱瞻基",
-    "contribute": 0.4287,
-    "yiren": 0.5204
+    "contribute": 0.4871,
+    "yiren": 0.5276
    },
    {
     "actor": "林更新",
     "role": "吴定缘",
-    "contribute": 0.1963,
-    "yiren": 0.6668
-   },
-   {
-    "actor": "吴幸键",
-    "role": "于谦",
-    "contribute": 0.0904,
-    "yiren": 0.2639
+    "contribute": 0.1665,
+    "yiren": 1
    },
    {
     "actor": "姜珮瑶",
     "role": "苏荆溪",
-    "contribute": 0.0798,
-    "yiren": 0.5653
+    "contribute": 0.0757,
+    "yiren": 0.5
    },
    {
-    "actor": "陈数",
-    "role": "张皇后",
-    "contribute": 0.0436,
-    "yiren": 0.4241
+    "actor": "吴幸键",
+    "role": "于谦",
+    "contribute": 0.066,
+    "yiren": 0
+   },
+   {
+    "actor": "张凯莹",
+    "role": "吴玉露",
+    "contribute": 0.0454,
+    "yiren": 0.5
    }
   ]
  },
@@ -2195,9 +2195,9 @@
   {
    "d": "2026-12-18",
    "board": "onair",
-   "rank": 3,
-   "idx": 1.843,
-   "trend": "up",
+   "rank": 5,
+   "idx": 1.437,
+   "trend": "down",
    "platform": "爱奇艺",
    "tv": [
     "CCTV8"
@@ -2209,32 +2209,32 @@
     {
      "actor": "成毅",
      "role": "朱瞻基",
-     "contribute": 0.4287,
-     "yiren": 0.5204
+     "contribute": 0.4871,
+     "yiren": 0.5276
     },
     {
      "actor": "林更新",
      "role": "吴定缘",
-     "contribute": 0.1963,
-     "yiren": 0.6668
-    },
-    {
-     "actor": "吴幸键",
-     "role": "于谦",
-     "contribute": 0.0904,
-     "yiren": 0.2639
+     "contribute": 0.1665,
+     "yiren": 1
     },
     {
      "actor": "姜珮瑶",
      "role": "苏荆溪",
-     "contribute": 0.0798,
-     "yiren": 0.5653
+     "contribute": 0.0757,
+     "yiren": 0.5
     },
     {
-     "actor": "陈数",
-     "role": "张皇后",
-     "contribute": 0.0436,
-     "yiren": 0.4241
+     "actor": "吴幸键",
+     "role": "于谦",
+     "contribute": 0.066,
+     "yiren": 0
+    },
+    {
+     "actor": "张凯莹",
+     "role": "吴玉露",
+     "contribute": 0.0454,
+     "yiren": 0.5
     }
    ]
   }
