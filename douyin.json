@@ -1,13 +1,13 @@
 {
   "keyword": "两京十五日",
-  "at": "2026-12-19 02:14",
-  "fetchedAt": "2026-12-18T18:14:31.385Z",
+  "at": "2026-12-19 08:30",
+  "fetchedAt": "2026-12-19T00:30:43.648Z",
   "encrypted": "2",
   "window": {
     "start": "20261119",
     "end": "20261218"
   },
-  "runs": 153,
+  "runs": 154,
   "days": [
     {
       "d": "20261019",
@@ -312,13 +312,13 @@
     {
       "d": "20261218",
       "comp": 0,
-      "search": 0
+      "search": 203096
     }
   ],
   "period": {
     "date": "20261218",
     "compAvg": 484482,
-    "searchAvg": 1477342,
+    "searchAvg": 1484112,
     "compPrevAvg": 40438,
     "searchPrevAvg": 127214,
     "compYearAvg": 5459,
